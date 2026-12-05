@@ -1,0 +1,17 @@
+# Automated D&D Character Sheet for Obsidian
+
+Build, level and play D&D 5e characters in Obsidian. Roll from the sheet, manage spells and equipment, and see what’s active during play. Start with the built-in 2014 and 2024 SRD options, or add your own compatible CLI and homebrew notes.
+
+## Windows beta
+
+The beta and its public updates are free. Use Windows desktop Obsidian with a local, non-synced vault. Start in a separate test vault and keep a backup. Mobile, macOS, Linux and vault sync are untested for this beta.
+
+- [Setup guide: BRAT and manual ZIP](START%20HERE.md)
+- [Downloads and release notes](https://github.com/TheDMsCodex/automated-dnd-character-sheet-releases/releases)
+- [Beta licence](LICENSE.txt) and [third-party notices](THIRD-PARTY-NOTICES.txt)
+
+## Feedback and support
+
+[Feedback and bug reports](https://github.com/TheDMsCodex/automated-dnd-character-sheet-releases/issues) are welcome. Tell me your Obsidian version, what you tried, what you expected and what happened. Please don’t include your vault, rules library or unredacted character files.
+
+[Patreon subscribers](https://www.patreon.com/c/thedmscodex/membership) can get direct support through their membership.

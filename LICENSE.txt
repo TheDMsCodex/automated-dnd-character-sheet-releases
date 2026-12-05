@@ -1,0 +1,63 @@
+AUTOMATED D&D CHARACTER SHEET FOR OBSIDIAN
+Public Windows beta licence v1.0 — effective upon first official public release
+
+Copyright (c) 2026 Luke Griffiths (The DM's Codex). All rights reserved
+in the original plugin code and original accompanying materials except
+as expressly permitted below. Third-party material has its own terms.
+
+1. Using the beta
+
+You may install and use an official copy of the beta on your own devices
+for personal use, including in your own games, and keep private install
+and backup copies. This permission is non-exclusive and non-transferable.
+The beta and its public updates are free for everyone. I'll release
+updates during testing, and feedback is welcome.
+
+Patreon subscribers can get direct support through their membership:
+https://www.patreon.com/c/thedmscodex/membership
+
+2. Share the official link
+
+You may share the official announcement or download link. Without
+written permission, do not redistribute, sell, mirror, or sublicense
+the original plugin files or modified copies of them, including in a
+shared vault. Keep ownership and licence notices with your copies.
+The original plugin is proprietary, not open source. These restrictions
+do not apply to third-party material where its separate terms allow use
+or redistribution, or to rights that cannot lawfully be restricted.
+
+3. Supported setup and your data
+
+This beta supports Windows desktop Obsidian using a local vault outside
+any sync service. Mobile, macOS, Linux and vault synchronisation are not
+supported or verified for this beta. Do not have separate apps, windows
+running independent instances, or devices write to the same character
+files at the same time. Use a separate test vault and keep backups.
+
+You retain any rights you have in your notes, characters, and exports.
+These terms do not prevent you from sharing content you are otherwise
+entitled to share. Leave the original plugin files out of shared vaults,
+and do not include private notes or unredacted files in feedback.
+
+4. Third-party material and statutory rights
+
+See THIRD-PARTY-NOTICES.txt on the official download page and the notices
+in the installed main.js file. The bundled SRD 5.1 and SRD 5.2.1 materials
+are under CC BY 4.0; Preact and Zod are under MIT. This licence does not
+limit your separate rights in those materials. The plugin is not an
+official product of Obsidian or Wizards of the Coast.
+
+Nothing in these terms limits any statutory rights or excludes or
+limits liability where that is not permitted by law.
+
+5. Ending use
+
+You can stop using the beta at any time. Withdrawing the official
+download does not by itself end permission for copies already obtained
+under these terms. For a material breach, the copyright holder may end
+that permission by written notice identifying the breach and allowing a
+reasonable opportunity to correct it where possible. If permission ends,
+stop using the original plugin. Your data and rights in third-party
+material are unaffected.
+
+Contact: use the details on the official beta download page.
