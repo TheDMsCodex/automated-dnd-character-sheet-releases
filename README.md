@@ -7,7 +7,7 @@ Build, level and play D&D 5e characters in Obsidian. Roll from the sheet, manage
 The beta and its public updates are free. Use Windows desktop Obsidian with a local, non-synced vault. Start in a separate test vault and keep a backup. Mobile, macOS, Linux and vault sync are untested for this beta.
 
 - [Setup guide: BRAT and manual ZIP](START%20HERE.md)
-- [Downloads and release notes](https://github.com/TheDMsCodex/automated-dnd-character-sheet-releases/releases)
+- [Download Windows beta 0.40.655 and read the release notes](https://github.com/TheDMsCodex/automated-dnd-character-sheet-releases/releases/tag/0.40.655)
 - [Beta licence](LICENSE.txt) and [third-party notices](THIRD-PARTY-NOTICES.txt)
 
 ## Feedback and support
