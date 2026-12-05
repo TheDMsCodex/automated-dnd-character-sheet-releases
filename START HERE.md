@@ -2,7 +2,7 @@
 
 Build, level and play a D&D 5e character in Obsidian. The beta and its public updates are free.
 
-Use Windows desktop Obsidian and a separate, local vault outside any sync service. Keep a backup. Read `LICENSE.txt` and `THIRD-PARTY-NOTICES.txt` before installing.
+Use Windows desktop Obsidian and a separate, local vault outside any sync service. Keep a backup. Mobile is untested. Read `LICENSE.txt` and `THIRD-PARTY-NOTICES.txt` before installing.
 
 ## Install with BRAT
 
@@ -15,8 +15,10 @@ BRAT 2.2.0 requires Obsidian 1.11.4 or newer. If you're on an older Obsidian ver
    https://github.com/TheDMsCodex/automated-dnd-character-sheet-releases
    ```
 
-3. Select **0.40.645**, then choose **Add Plugin**. In Community plugins, enable **Automated D&D Character Sheet** if needed.
+3. Select **0.40.653** to stay on that version, or **Latest version** to follow beta updates. Then choose **Add Plugin**. In Community plugins, enable **Automated D&D Character Sheet** if needed.
 4. Open the sheet's plugin settings and choose **Create character**. You can start with the built-in 2014 or 2024 options.
+
+If you already installed with BRAT, save your edits first. Run BRAT's **Plugins: Check for updates to all beta plugins and UPDATE** command. If you pinned 0.40.645, edit that BRAT entry and select 0.40.653 or Latest version.
 
 ## Install from the ZIP
 
