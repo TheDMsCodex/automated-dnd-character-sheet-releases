@@ -1,0 +1,89 @@
+# Automated D&D Character Sheet for Obsidian — FAQ
+
+## Getting started
+
+### What does the plugin do?
+
+It lets you build, level up, and play a D&D 5e character in your Obsidian vault. It helps manage abilities, proficiencies, equipment, spells, rolls, resources, and ongoing effects. It’s a character sheet, not a virtual tabletop or encounter manager.
+
+### Is it free? Do I need Patreon?
+
+The Windows beta and its public updates are free. Anyone can download and use the sheet. Patreon is optional and offers direct assistance and access to The DM’s Codex Discord on the Supporter and Super Supporter tiers.
+
+### What platforms have been tested?
+
+The 0.40.655 beta was tested on Windows desktop Obsidian with a local, non-synced vault. Mobile, macOS, Linux, and vault sync are untested for this beta. Start in a separate test vault and keep a backup.
+
+### How do I install or update it?
+
+Follow the [setup guide](START%20HERE.md). For BRAT, add `https://github.com/TheDMsCodex/automated-dnd-character-sheet-releases` and choose **Latest version**. If you already follow Latest version, save your edits and run BRAT’s update check. If you pinned an older beta, change that entry to Latest version.
+
+There’s also a manual ZIP on the [release page](https://github.com/TheDMsCodex/automated-dnd-character-sheet-releases/releases/tag/0.40.655). Follow the manual update instructions so you replace the plugin files, not your character data.
+
+### Do I need any other plugins?
+
+BRAT is for installing and updating the beta; you can install manually instead. The sheet has a built-in roller. **Dice Roller** is optional for 3D dice, and **Fantasy Statblocks** is optional for enhanced creature previews in Extras.
+
+## Building a character and finding rules
+
+### How do I create a character? Can I come back later?
+
+Open the plugin settings and select **Create character**. The setup wizard takes you through rules edition, XP or milestone advancement, class, species or race, background, abilities, equipment, and applicable spell choices. If you close it, use **Build → Character setup** to resume. Use **Build** to level up and make later choices.
+
+### Do I need a rules library? Can I use 2014 and 2024 options?
+
+You can start with the included 2014 or 2024 SRD options without adding any rules notes. The plugin does not include every option from the published books. You can add compatible local Markdown notes, including CLI and homebrew notes, through the **Notes library**. Options keep their original source and edition; whether you can select one depends on the rules and prerequisites that apply.
+
+### Why can’t I find a class, spell, feat, or item?
+
+Check that the relevant notes folder is in the **Notes library**, or that **Show SRD character choices** is on if you’re looking for an included option. New characters use the library in plugin settings. For an existing character, check **Build → Character Foundation → Notes library** as well.
+
+Use **Scan options** to check what the plugin sees. A large library can take a while; the scan button shows when it’s working. Scanning does not change your characters. If an option is found but unavailable, check its edition, prerequisites, or spell-list eligibility.
+
+### Can I add homebrew or enter something manually?
+
+Yes. Use **Install blank templates** in the plugin settings, fill in a copy, and add the folder containing your finished notes to the Notes library. You can also add options manually where the sheet offers **Add manually**, and configure supported mechanics through **Properties**. A plain rules description is useful for reference, but it does not automatically make every rule playable.
+
+## Using the sheet at the table
+
+### What are the review ticks and the Properties cog for?
+
+**Finish setup** takes you to **Features** so you can check what was added. Open a feature, read its description, and check its result in Play, Actions, Spells, or Inventory. Tick it once you’re satisfied. The tick records your review; it doesn’t turn the feature on or make it work.
+
+Use the **Properties** cog on the relevant feature, spell, or item to inspect or correct its mechanics. Where a feature has an **ⓘ** button, click it for help finding the right control.
+
+### Why doesn’t a feature have a Use button?
+
+Not every feature is a separate action. A passive benefit may already be included in a statistic or roll. Some benefits are options on an existing attack or damage roll, while **Available Mechanics** shows reminders for things you resolve at the table. Check the feature’s description and how-to before adding a duplicate action.
+
+### How do I apply a bonus or advantage that only applies sometimes?
+
+On desktop, right-click the relevant roll to open **Roll Options** and choose the applicable context if one is offered. A circumstantial **A** or **D** badge explains the condition; it doesn’t apply advantage or disadvantage automatically. Check that the condition is true at your table before using it.
+
+### How do I upcast, cast a ritual, or use a free cast?
+
+In **Spells**, cast from the row for the level you want. For a deliberate upcast, use the higher-level row. If the selected slot is spent, the sheet can offer eligible alternatives for you to confirm.
+
+Eligible ritual or free casts appear as separate choices when the spell’s source allows them. Rituals don’t spend a slot; a limited free cast uses its own allowance.
+
+### What does the sheet track for me?
+
+It can track things like your HP, spell slots, uses, concentration, and supported effects on your character. Check **Active** to see what’s running, and end an effect there if it ends at the table and the sheet can’t detect why. You and the DM still decide what happens to other creatures, whether a situational rule applies, and when the encounter advances.
+
+### Does changing a source note update my character automatically?
+
+No. Your character keeps its saved setup. Use **Refresh rules** on the relevant linked record when you intentionally want to apply a source change, then review the result. Back up first if you’ve made manual corrections. A library scan doesn’t refresh your character.
+
+## Saves, sharing, and support
+
+### Where is my character saved? How do I back it up or move it?
+
+Your character lives in your vault as a Markdown note linked to a separate data file. New vaults normally use `D&D Character Sheet/Character Data` for saved data; older setups may keep their existing location. Back up both the note and its data.
+
+For a portable copy, go to **plugin settings → Characters & backups** and use **Export character** or **Back up character**. **Import character** creates a separate character instead of overwriting one. Exports can contain private notes and don’t bundle your source library or artwork. For a printable copy, use **Print / PDF** on the sheet.
+
+### Where can I report a bug or get help?
+
+Use [GitHub Issues](https://github.com/TheDMsCodex/automated-dnd-character-sheet-releases/issues). Include your plugin and Obsidian versions, what you clicked, what you expected, and what happened. If it’s a rules issue, include the edition, level if relevant, and the name of the feature, item, or spell. Please don’t attach your whole vault, rules library, or unredacted character files.
+
+[Patreon Supporter and Super Supporter members](https://www.patreon.com/c/thedmscodex/membership) can get direct help and share issues or feedback on The DM’s Codex Discord.
