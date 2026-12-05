@@ -11,11 +11,9 @@ BRAT 2.2.0 requires Obsidian 1.11.4 or newer. If you're on an older Obsidian ver
 1. In your test vault, open **Settings → Community plugins**. Enable community plugins if prompted, then install and enable **BRAT** by TfTHacker.
 2. Open **Settings → BRAT → Add beta plugin**, then copy and paste this repository URL:
 
-   
-```
+   ```
    https://github.com/TheDMsCodex/automated-dnd-character-sheet-releases
-   
-```
+   ```
 
 3. Select **0.40.645**, then choose **Add Plugin**. In Community plugins, enable **Automated D&D Character Sheet** if needed.
 4. Open the sheet's plugin settings and choose **Create character**. You can start with the built-in 2014 or 2024 options.
