@@ -12,13 +12,13 @@ The Windows beta and its public updates are free. Anyone can download and use th
 
 ### What platforms have been tested?
 
-The 0.40.655 beta was tested on Windows desktop Obsidian with a local, non-synced vault. Mobile, macOS, Linux, and vault sync are untested for this beta. Start in a separate test vault and keep a backup.
+The 0.40.685 beta was tested on Windows desktop Obsidian with a local, non-synced vault. Mobile, macOS, Linux, and vault sync are untested for this beta. Start in a separate test vault and keep a backup.
 
 ### How do I install or update it?
 
 Follow the [setup guide](START%20HERE.md). For BRAT, add `https://github.com/TheDMsCodex/automated-dnd-character-sheet-releases` and choose **Latest version**. If you already follow Latest version, save your edits and run BRAT’s update check. If you pinned an older beta, change that entry to Latest version.
 
-There’s also a manual ZIP on the [release page](https://github.com/TheDMsCodex/automated-dnd-character-sheet-releases/releases/tag/0.40.655). Follow the manual update instructions so you replace the plugin files, not your character data.
+There’s also a manual ZIP on the [release page](https://github.com/TheDMsCodex/automated-dnd-character-sheet-releases/releases/tag/0.40.685). Follow the manual update instructions so you replace the plugin files, not your character data.
 
 ### Do I need any other plugins?
 
