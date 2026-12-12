@@ -8,7 +8,7 @@ It lets you build, level up, and play a D&D 5e character in your Obsidian vault.
 
 ### Is it free? Do I need Patreon?
 
-The Windows beta and its public updates are free. Anyone can download and use the sheet. Patreon is optional and offers direct assistance and access to The DM’s Codex Discord on the Supporter and Super Supporter tiers.
+The Windows beta and its public updates are free. You don’t need Patreon to use the sheet or join the Discord community.
 
 ### What platforms have been tested?
 
@@ -86,4 +86,6 @@ For a portable copy, go to **plugin settings → Characters & backups** and use 
 
 Use [GitHub Issues](https://github.com/TheDMsCodex/automated-dnd-character-sheet-releases/issues). Include your plugin and Obsidian versions, what you clicked, what you expected, and what happened. If it’s a rules issue, include the edition, level if relevant, and the name of the feature, item, or spell. Please don’t attach your whole vault, rules library, or unredacted character files.
 
-[Patreon Supporter and Super Supporter members](https://www.patreon.com/c/thedmscodex/membership) can get direct help and share issues or feedback on The DM’s Codex Discord.
+Everyone can join [The DM’s Codex Discord](https://discord.gg/Y4yBN3rczc) to ask questions, share feedback and chat about the character sheet, Dungeons & Warcraft homebrew, Obsidian vaults and Markdown notes.
+
+[Patreon Supporters and Super Supporters](https://www.patreon.com/c/thedmscodex/membership) also get a private area for direct help, previews and playtesting.
