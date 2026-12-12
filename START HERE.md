@@ -28,4 +28,10 @@ If you already installed with BRAT, save your edits first. Run BRAT's **Plugins:
 
 The optional `Homebrew Templates` folder contains blank templates. You can keep a copy in your vault to write your own notes and select the folder in the plugin's **Notes library** setting.
 
-Feedback is welcome. Tell me what you tried, what you expected and what happened. Please don't send an entire vault or unredacted character files. [Patreon subscribers](https://www.patreon.com/c/thedmscodex/membership) can get direct support through their membership.
+## Community and support
+
+Everyone can join [The DM’s Codex Discord](https://discord.gg/Y4yBN3rczc) to ask questions and share feedback.
+
+Tell me what you tried, what you expected and what happened. Please don't send an entire vault or unredacted character files.
+
+[Patreon Supporters and Super Supporters](https://www.patreon.com/c/thedmscodex/membership) also get a private area for direct help, previews and playtesting.
