@@ -15,4 +15,6 @@ The beta and its public updates are free. Use Windows desktop Obsidian with a lo
 
 [Feedback and bug reports](https://github.com/TheDMsCodex/automated-dnd-character-sheet-releases/issues) are welcome. Tell me your Obsidian version, what you tried, what you expected and what happened. Please don’t include your vault, rules library or unredacted character files.
 
-[Patreon subscribers](https://www.patreon.com/c/thedmscodex/membership) can get direct support through their membership.
+Everyone’s welcome in [The DM’s Codex Discord](https://discord.gg/Y4yBN3rczc). Come chat about the character sheet plugin, Dungeons & Warcraft homebrew, Obsidian vaults and Markdown notes.
+
+[Patreon Supporters and Super Supporters](https://www.patreon.com/c/thedmscodex/membership) also get a private area for direct help, previews and playtesting.
