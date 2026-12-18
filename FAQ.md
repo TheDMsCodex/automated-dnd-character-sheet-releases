@@ -12,13 +12,13 @@ The Windows beta and its public updates are free. You don’t need Patreon to us
 
 ### What platforms have been tested?
 
-The 0.40.737 beta was tested on Windows desktop Obsidian with a local, non-synced vault. Mobile, macOS, Linux, and vault sync are untested for this beta. Start in a separate test vault and keep a backup.
+The 0.40.762 beta was tested on Windows desktop Obsidian with a local, non-synced vault. Mobile, macOS, Linux, and vault sync are untested for this beta. Start in a separate test vault and keep a backup.
 
 ### How do I install or update it?
 
 Follow the [setup guide](START%20HERE.md). For BRAT, add `https://github.com/TheDMsCodex/automated-dnd-character-sheet-releases` and choose **Latest version**. If you already follow Latest version, save your edits and run BRAT’s update check. If you pinned an older beta, change that entry to Latest version.
 
-There’s also a manual ZIP on the [release page](https://github.com/TheDMsCodex/automated-dnd-character-sheet-releases/releases/tag/0.40.737). Follow the manual update instructions so you replace the plugin files, not your character data.
+There’s also a manual ZIP on the [release page](https://github.com/TheDMsCodex/automated-dnd-character-sheet-releases/releases/tag/0.40.762). Follow the manual update instructions so you replace the plugin files, not your character data.
 
 ### Do I need any other plugins?
 
@@ -84,7 +84,7 @@ For a portable copy, go to **plugin settings → Characters & backups** and use 
 
 ### Where can I report a bug or get help?
 
-Use [GitHub Issues](https://github.com/TheDMsCodex/automated-dnd-character-sheet-releases/issues). Include your plugin and Obsidian versions, what you clicked, what you expected, and what happened. If it’s a rules issue, include the edition, level if relevant, and the name of the feature, item, or spell. Please don’t attach your whole vault, rules library, or unredacted character files.
+Choose **Report an Issue** in the character sheet plugin's Settings to open a [GitHub Issues](https://github.com/TheDMsCodex/automated-dnd-character-sheet-releases/issues) draft with your plugin version already filled in. Include your Obsidian version, what you clicked, what you expected, and what happened. If it’s a rules issue, include the edition, level if relevant, and the name of the feature, item, or spell. Please don’t attach your whole vault, rules library, or unredacted character files.
 
 Everyone can join [The DM’s Codex Discord](https://discord.gg/Y4yBN3rczc) to ask questions, share feedback and chat about the character sheet, Dungeons & Warcraft homebrew, Obsidian vaults and Markdown notes.
 
