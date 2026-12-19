@@ -16,9 +16,13 @@ The beta is desktop-only and requires Obsidian 1.15.1 or newer from version 0.40
 
 ### How do I install or update it?
 
-Follow the [setup guide](START%20HERE.md). **If updating from 0.40.763 or earlier, follow the one-time identity migration first.** When the official listing is available, install or update using Community plugins. Until then, for BRAT, add `https://github.com/TheDMsCodex/automated-dnd-character-sheet-releases` and choose **Latest version**. For subsequent same-ID updates, save your edits and run BRAT’s update check. If you pinned an older beta, change that entry to Latest version. When switching to Community plugins, back up first and remove the repository from BRAT's tracking without uninstalling the sheet.
+Open **Settings → Community plugins → Browse**, search for [Automated DnD Character Sheet](https://community.obsidian.md/plugins/automated-dnd-character-sheet), then choose **Install** and **Enable**. For future updates, save your work, open **Settings → Community plugins → Check for updates**, then select **Update** for the character sheet if one is available. See the [setup guide](START%20HERE.md).
 
 There’s also a manual ZIP on the [release page](https://github.com/TheDMsCodex/automated-dnd-character-sheet-releases/releases). Follow the manual update instructions so you replace the plugin files, not your character data.
+
+### I installed through BRAT. Do I need to reinstall?
+
+No. Save your work and back up your vault first. Update through BRAT to 0.40.766 or newer and verify your characters and settings. If you're on 0.40.763 or earlier, follow the [one-time identity upgrade](START%20HERE.md#one-time-upgrade-from-040763-or-earlier) first. In **Settings → BRAT → Beta plugin list**, click the **X** next to `TheDMsCodex/automated-dnd-character-sheet-releases` and click once more to confirm removal from tracking. Do not uninstall the character sheet. It remains installed and enabled with your existing data. Use Obsidian's normal Community plugins update check from now on. See the [step-by-step BRAT transition guide](START%20HERE.md#switch-from-brat-to-community-updates).
 
 ### Why are there two character sheet plugins after updating?
 
@@ -26,7 +30,7 @@ The official directory requires the new ID `automated-dnd-character-sheet`; olde
 
 ### Do I need any other plugins?
 
-BRAT is for installing and updating the beta; you can install manually instead. The sheet has a built-in roller. **Dice Roller** is optional for 3D dice, and **Fantasy Statblocks** is optional for enhanced creature previews in Extras.
+No other plugin is required. You can install and update through Community plugins without BRAT; manual and BRAT installation remain optional. The sheet has a built-in roller. **Dice Roller** is optional for 3D dice, and **Fantasy Statblocks** is optional for enhanced creature previews in Extras.
 
 ## Building a character and finding rules
 

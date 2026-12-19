@@ -8,12 +8,15 @@ The beta and its public updates are free. Version 0.40.766 requires Obsidian 1.1
 
 **Updating from 0.40.763 or earlier?** The official-directory identity is now `automated-dnd-character-sheet` (display name **Automated DnD Character Sheet**). Back up your vault, disable the old installation, keep its settings until verified, and follow the [one-time upgrade guide](START%20HERE.md#one-time-upgrade-from-040763-or-earlier). Character notes, data and templates stay in their existing locations. The new installation copies validated previous settings only if it has no settings of its own and refuses to start if the old plugin is enabled.
 
+- [Official Obsidian Community listing](https://community.obsidian.md/plugins/automated-dnd-character-sheet)
 - [Setup and update guide](START%20HERE.md)
 - [Frequently asked questions](FAQ.md)
 - [Download the current Windows beta and read the release notes](https://github.com/TheDMsCodex/automated-dnd-character-sheet-releases/releases)
 - [Beta licence](LICENSE) and [third-party notices](THIRD-PARTY-NOTICES.txt)
 
-Once the plugin is listed in Community plugins, install and update it there. Until the listing is available, use BRAT or the manual ZIP. No rules library or other plugin is needed to create a character; Dice Roller and Fantasy Statblocks are optional integrations.
+Install and update directly through Obsidian's Community plugins: **Settings → Community plugins → Browse → Automated DnD Character Sheet → Install → Enable**. The plugin remains a free public beta.
+
+Already using BRAT? Update to the current version first, confirm your characters and settings, then [remove only the repository from BRAT's tracking list](START%20HERE.md#switch-from-brat-to-community-updates). Do not uninstall the character sheet. Future updates can be checked through **Settings → Community plugins → Check for updates**. No rules library or other plugin is needed to create a character; Dice Roller and Fantasy Statblocks are optional integrations.
 
 Open Settings and choose **Create character** to start the initial setup wizard for a new character, or reopen an existing character note. Review your Features and their Properties before play. The character note links to companion JSON data; back up both. The sheet assists the player, not the DM's encounter tracking.
 

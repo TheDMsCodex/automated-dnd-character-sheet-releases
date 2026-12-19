@@ -4,6 +4,26 @@ Build, level and play a D&D 5e character in Obsidian. The beta and its public up
 
 Requires Obsidian 1.15.1 or newer. Use Windows desktop Obsidian and a separate, local vault outside any sync service. Keep a backup. This build is desktop-only; mobile, macOS, Linux and vault sync remain untested. Read `LICENSE.txt` and `THIRD-PARTY-NOTICES.txt` before installing.
 
+## Install from Community plugins
+
+The recommended route for new users is the [Obsidian Community directory](https://community.obsidian.md/plugins/automated-dnd-character-sheet). BRAT is not required.
+
+1. Open **Settings → Community plugins → Browse**.
+2. Search for **Automated DnD Character Sheet**, choose **Install** and then **Enable**.
+3. Open the plugin's settings and choose **Create character** for a new character, or reopen your existing character notes.
+4. For future updates, save your edits, open **Settings → Community plugins**, select **Check for updates**, then select **Update** next to the character sheet when a new version is available.
+
+## Switch from BRAT to Community updates
+
+If you already installed the beta through BRAT, keep the existing installation and its data. You do not need to reinstall or recreate your characters.
+
+1. Save your work and back up the vault, including its configuration and character data folders. Update to **0.40.766** or newer through BRAT first. If you were on 0.40.763 or earlier, complete the [one-time identity upgrade](#one-time-upgrade-from-040763-or-earlier) below before continuing. Reopen an existing character and confirm your settings.
+2. Go to **Settings → BRAT → Beta plugin list**. Find `TheDMsCodex/automated-dnd-character-sheet-releases`, click its **X** (Remove this beta plugin), and click **Click once more to confirm removal**. This removes only BRAT's update tracking, not the installed character sheet or its settings. Leave any other repositories you use in BRAT alone.
+3. Go to **Settings → Community plugins**. Confirm **Automated DnD Character Sheet** is still installed and enabled. Choose **Check for updates**; when a future release is available, use the normal Obsidian **Update** button. The current version may already be up to date.
+4. Reopen your characters. Your saved characters, review ticks, templates and settings should be unchanged. If they are not, stop and keep your backup; do not create replacement character data or delete plugin folders.
+
+Do **not** use the uninstall/trash button under Community plugins for this transition. Keep BRAT installed if you still use it for other plugins. You can use the normal BRAT tracking-list removal even if its graduated-plugin checker does not recognise this beta.
+
 ## One-time upgrade from 0.40.763 or earlier
 
 Obsidian's official directory requires a new plugin identifier. The new installation uses `automated-dnd-character-sheet` instead of `native-character-sheet-v2`. Your existing Markdown characters, companion JSON data, review ticks, templates, and saved rules library locations stay where they are. This is an installation change, not a character conversion.
@@ -17,19 +37,9 @@ If startup reports a settings or conflicting-data-folder error, keep both sets o
 
 If startup succeeds but the settings differ from your previous installation, stop before opening or creating characters. Disable both installations and back up both plugin folders, including their separate `data.json` files, as well as all character files. Existing new-ID settings take precedence. Compare the saved settings with your backup, particularly the character data folder, character note folder and Notes library. If the new settings are unintended and the old settings are verified, move only the new plugin's `data.json` to a separate backup location while both plugins are disabled. Keep the old settings in place, then enable only the new plugin to retry the migration. Verify the settings before reopening your characters.
 
-## Install from Community plugins (when listed)
-
-When Automated DnD Character Sheet appears in the Community plugins directory:
-
-1. Open **Settings → Community plugins → Browse**.
-2. Search for **Automated DnD Character Sheet**, choose **Install** and then **Enable**.
-3. Open its settings and choose **Create character** for a new character, or reopen existing character notes.
-
-If switching from BRAT after the one-time migration above, back up the vault first and remove this repository from BRAT's update tracking without uninstalling the sheet. Use Community plugins updates once the listing is available. Until then, use BRAT or the manual ZIP below.
-
 ## Install with BRAT
 
-This plugin release requires Obsidian 1.15.1 or newer, including when installed manually. Upgrade Obsidian before updating the plugin. This release was tested on Windows Obsidian 1.15.1.
+Community plugins are recommended for new installations and updates. BRAT remains an optional installation method and can be used to bring an earlier BRAT installation up to date before switching. This release requires Obsidian 1.15.1 or newer, including when installed manually. Upgrade Obsidian before updating the plugin. This release was tested on Windows Obsidian 1.15.1.
 
 1. In your test vault, open **Settings → Community plugins**. Enable community plugins if prompted, then install and enable **BRAT** by TfTHacker.
 2. Open **Settings → BRAT → Add beta plugin**, then copy and paste this repository URL:
