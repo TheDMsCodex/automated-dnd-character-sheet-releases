@@ -12,13 +12,13 @@ The Windows beta and its public updates are free. You don’t need Patreon to us
 
 ### What platforms have been tested?
 
-The 0.40.762 beta was tested on Windows desktop Obsidian with a local, non-synced vault. Mobile, macOS, Linux, and vault sync are untested for this beta. Start in a separate test vault and keep a backup.
+The beta is desktop-only, with Windows desktop Obsidian and a local, non-synced vault verified. Mobile installation is disabled; macOS, Linux and vault sync are untested. Start in a separate test vault and keep a backup.
 
 ### How do I install or update it?
 
-Follow the [setup guide](START%20HERE.md). For BRAT, add `https://github.com/TheDMsCodex/automated-dnd-character-sheet-releases` and choose **Latest version**. If you already follow Latest version, save your edits and run BRAT’s update check. If you pinned an older beta, change that entry to Latest version.
+Follow the [setup guide](START%20HERE.md). When the official listing is available, install or update using Community plugins. Until then, for BRAT, add `https://github.com/TheDMsCodex/automated-dnd-character-sheet-releases` and choose **Latest version**. If you already follow Latest version, save your edits and run BRAT’s update check. If you pinned an older beta, change that entry to Latest version. When switching to Community plugins, back up first and remove the repository from BRAT's tracking without uninstalling the sheet.
 
-There’s also a manual ZIP on the [release page](https://github.com/TheDMsCodex/automated-dnd-character-sheet-releases/releases/tag/0.40.762). Follow the manual update instructions so you replace the plugin files, not your character data.
+There’s also a manual ZIP on the [release page](https://github.com/TheDMsCodex/automated-dnd-character-sheet-releases/releases). Follow the manual update instructions so you replace the plugin files, not your character data.
 
 ### Do I need any other plugins?
 
