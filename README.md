@@ -1,4 +1,4 @@
-# Automated D&D Character Sheet for Obsidian
+# Automated DnD Character Sheet
 
 Build, level and play D&D 5e characters in Obsidian. Roll from the sheet, manage spells and equipment, and see what’s active during play. Start with the built-in 2014 and 2024 SRD options, or add your own compatible CLI and homebrew notes.
 
