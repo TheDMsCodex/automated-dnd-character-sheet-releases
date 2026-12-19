@@ -41,7 +41,7 @@ Character notes, companion data, rules parsing and dice calculations stay local.
 
 The plugin reads and writes notes, character data, recovery files, templates and imported portrait copies inside the current vault. During the one-time installation-ID migration, it reads the vault's local enabled-plugin list and the disabled old plugin's settings, then saves validated settings in its own folder. It never changes the enabled-plugin list, old settings or character file locations. Import reads the file you explicitly choose; export and Print/PDF use your selected system destination. It does not scan arbitrary folders outside the vault or install its own updates.
 
-The plugin uses Obsidian's vault file lists to locate character notes, templates, portraits and configured Notes library content. It writes to the system clipboard only when you choose Copy report in settings; it does not read clipboard contents. The report remains local until you decide to share it.
+The plugin uses Obsidian's vault file lists to locate character notes, templates, portraits and configured Notes library content. It writes to the system clipboard only when you choose Copy report in settings; it does not read clipboard contents. Review and redact the report before copying: system clipboard history, sync or clipboard utilities may retain or transmit anything you copy.
 
 ## Third-party attribution
 
