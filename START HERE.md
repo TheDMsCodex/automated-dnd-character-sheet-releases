@@ -15,6 +15,8 @@ Obsidian's official directory requires a new plugin identifier. The new installa
 
 If startup reports a settings or conflicting-data-folder error, keep both sets of files and restore the matching settings from your backup rather than creating missing character data. To roll back, disable the new plugin first and enable the old one only after confirming compatibility with your saved schema and backup.
 
+If startup succeeds but the settings differ from your previous installation, stop before opening or creating characters. Disable both installations and back up both plugin folders, including their separate `data.json` files, as well as all character files. Existing new-ID settings take precedence. Compare the saved settings with your backup, particularly the character data folder, character note folder and Notes library. If the new settings are unintended and the old settings are verified, move only the new plugin's `data.json` to a separate backup location while both plugins are disabled. Keep the old settings in place, then enable only the new plugin to retry the migration. Verify the settings before reopening your characters.
+
 ## Install from Community plugins (when listed)
 
 When Automated DnD Character Sheet appears in the Community plugins directory:
