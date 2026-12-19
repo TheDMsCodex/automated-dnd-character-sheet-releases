@@ -2,7 +2,7 @@
 
 Build, level and play a D&D 5e character in Obsidian. The beta and its public updates are free. In Community plugins, the display name is **Automated DnD Character Sheet**.
 
-Use Windows desktop Obsidian and a separate, local vault outside any sync service. Keep a backup. This build is desktop-only; mobile, macOS, Linux and vault sync remain untested. Read `LICENSE.txt` and `THIRD-PARTY-NOTICES.txt` before installing.
+Requires Obsidian 1.15.1 or newer. Use Windows desktop Obsidian and a separate, local vault outside any sync service. Keep a backup. This build is desktop-only; mobile, macOS, Linux and vault sync remain untested. Read `LICENSE.txt` and `THIRD-PARTY-NOTICES.txt` before installing.
 
 ## One-time upgrade from 0.40.763 or earlier
 
@@ -29,7 +29,7 @@ If switching from BRAT after the one-time migration above, back up the vault fir
 
 ## Install with BRAT
 
-BRAT 2.2.0 requires Obsidian 1.11.4 or newer. If you're on an older Obsidian version, use the manual ZIP below. The directory candidate has been tested on Windows Obsidian 1.15.1; a previous beta was tested on Obsidian 1.4.16 using the manual route.
+This plugin release requires Obsidian 1.15.1 or newer, including when installed manually. Upgrade Obsidian before updating the plugin. This release was tested on Windows Obsidian 1.15.1.
 
 1. In your test vault, open **Settings → Community plugins**. Enable community plugins if prompted, then install and enable **BRAT** by TfTHacker.
 2. Open **Settings → BRAT → Add beta plugin**, then copy and paste this repository URL:

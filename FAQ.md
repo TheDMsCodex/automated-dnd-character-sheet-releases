@@ -12,7 +12,7 @@ The Windows beta and its public updates are free. You don’t need Patreon to us
 
 ### What platforms have been tested?
 
-The beta is desktop-only, with Windows desktop Obsidian and a local, non-synced vault verified. Mobile installation is disabled; macOS, Linux and vault sync are untested. Start in a separate test vault and keep a backup.
+The beta is desktop-only and requires Obsidian 1.15.1 or newer from version 0.40.766. Windows desktop Obsidian 1.15.1 and local, non-synced vaults have been tested. Mobile installation is disabled; macOS, Linux and vault sync are untested. Start in a separate test vault and keep a backup.
 
 ### How do I install or update it?
 
