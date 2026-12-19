@@ -1,9 +1,9 @@
 {
-  "id": "native-character-sheet-v2",
-  "name": "Automated D&D Character Sheet",
-  "version": "0.40.763",
+  "id": "automated-dnd-character-sheet",
+  "name": "Automated DnD Character Sheet",
+  "version": "0.40.764",
   "minAppVersion": "1.4.0",
-  "description": "Create, level and play D&D 5e characters with built-in 2014 and 2024 SRD options, dice rolls, spells, equipment and editable mechanics.",
+  "description": "Create, level and play DnD 5e characters with built-in 2014 and 2024 SRD options, dice rolls, spells, equipment and editable mechanics.",
   "author": "Griff",
   "isDesktopOnly": true,
   "authorUrl": "https://www.patreon.com/c/thedmscodex",

@@ -16,9 +16,13 @@ The beta is desktop-only, with Windows desktop Obsidian and a local, non-synced 
 
 ### How do I install or update it?
 
-Follow the [setup guide](START%20HERE.md). When the official listing is available, install or update using Community plugins. Until then, for BRAT, add `https://github.com/TheDMsCodex/automated-dnd-character-sheet-releases` and choose **Latest version**. If you already follow Latest version, save your edits and run BRAT’s update check. If you pinned an older beta, change that entry to Latest version. When switching to Community plugins, back up first and remove the repository from BRAT's tracking without uninstalling the sheet.
+Follow the [setup guide](START%20HERE.md). **If updating from 0.40.763 or earlier, follow the one-time identity migration first.** When the official listing is available, install or update using Community plugins. Until then, for BRAT, add `https://github.com/TheDMsCodex/automated-dnd-character-sheet-releases` and choose **Latest version**. For subsequent same-ID updates, save your edits and run BRAT’s update check. If you pinned an older beta, change that entry to Latest version. When switching to Community plugins, back up first and remove the repository from BRAT's tracking without uninstalling the sheet.
 
 There’s also a manual ZIP on the [release page](https://github.com/TheDMsCodex/automated-dnd-character-sheet-releases/releases). Follow the manual update instructions so you replace the plugin files, not your character data.
+
+### Why are there two character sheet plugins after updating?
+
+The official directory requires the new ID `automated-dnd-character-sheet`; older beta releases use `native-character-sheet-v2`. Save and back up your vault, disable the old **Automated D&D Character Sheet**, and enable **Automated DnD Character Sheet**. Keep the old disabled plugin folder and settings until you have verified your characters. The new installation copies the validated old settings on first startup if it has none yet. The sheet does not move character data, so reopen your existing notes rather than creating characters again. See the [one-time upgrade instructions](START%20HERE.md#one-time-upgrade-from-040763-or-earlier).
 
 ### Do I need any other plugins?
 

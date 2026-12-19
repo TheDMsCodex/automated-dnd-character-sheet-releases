@@ -6,6 +6,8 @@ Build, level and play D&D 5e characters in Obsidian. Roll from the sheet, manage
 
 The beta and its public updates are free. Use Windows desktop Obsidian with a local, non-synced vault. Start in a separate test vault and keep a backup. This desktop-only build is not available on mobile; macOS, Linux and vault sync remain untested.
 
+**Updating from 0.40.763 or earlier?** The official-directory identity is now `automated-dnd-character-sheet` (display name **Automated DnD Character Sheet**). Back up your vault, disable the old installation, keep its settings until verified, and follow the [one-time upgrade guide](START%20HERE.md#one-time-upgrade-from-040763-or-earlier). Character notes, data and templates stay in their existing locations. The new installation copies validated previous settings on first startup and refuses to start if the old plugin is enabled.
+
 - [Setup and update guide](START%20HERE.md)
 - [Frequently asked questions](FAQ.md)
 - [Download the current Windows beta and read the release notes](https://github.com/TheDMsCodex/automated-dnd-character-sheet-releases/releases)
@@ -13,7 +15,7 @@ The beta and its public updates are free. Use Windows desktop Obsidian with a lo
 
 Once the plugin is listed in Community plugins, install and update it there. Until the listing is available, use BRAT or the manual ZIP. No rules library or other plugin is needed to create a character; Dice Roller and Fantasy Statblocks are optional integrations.
 
-Open Settings and choose **Create character** to start the initial setup wizard. Review your Features and their Properties before play. The character note links to companion JSON data; back up both. The sheet assists the player, not the DM's encounter tracking.
+Open Settings and choose **Create character** to start the initial setup wizard for a new character, or reopen an existing character note. Review your Features and their Properties before play. The character note links to companion JSON data; back up both. The sheet assists the player, not the DM's encounter tracking.
 
 ## Screenshots
 
@@ -37,7 +39,7 @@ The original plugin is closed source and proprietary, copyright © 2026 Luke Gri
 
 Character notes, companion data, rules parsing and dice calculations stay local. There is no client-side telemetry or automatic upload of vault or character data. Diagnostic logging is optional and local. Settings support, documentation and issue links open the relevant website when clicked; an issue draft includes only the plugin version and blank reproduction fields. Remote portraits or images you link may contact their image hosts. Review and redact any report or screenshot before posting it.
 
-The plugin reads and writes notes, character data, recovery files, templates and imported portrait copies inside the current vault. Import reads the file you explicitly choose; export and Print/PDF use your selected system destination. It does not scan arbitrary folders outside the vault or install its own updates.
+The plugin reads and writes notes, character data, recovery files, templates and imported portrait copies inside the current vault. During the one-time installation-ID migration, it reads the vault's local enabled-plugin list and the disabled old plugin's settings, then saves validated settings in its own folder. It never changes the enabled-plugin list, old settings or character file locations. Import reads the file you explicitly choose; export and Print/PDF use your selected system destination. It does not scan arbitrary folders outside the vault or install its own updates.
 
 ## Third-party attribution
 
