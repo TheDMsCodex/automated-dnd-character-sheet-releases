@@ -46,7 +46,7 @@ You can start with the included 2014 or 2024 SRD options without adding any rule
 
 Check that the relevant notes folder is in the **Notes library**, or that **Show SRD character choices** is on if you’re looking for an included option. New characters use the library in plugin settings. For an existing character, check **Build → Character Foundation → Notes library** as well.
 
-Use **Scan options** to check what the plugin sees. A large library can take a while; the scan button shows when it’s working. Scanning does not change your characters. If an option is found but unavailable, check its edition, prerequisites, or spell-list eligibility.
+Use **Scan options** to check what the plugin sees. A large library can take a while; the scan button shows when it’s working. The scan separates library problems from rules needing automation review. A review notice does not necessarily mean a note failed to import. Both `ttrpg-cli/` and `ttrpg/` CLI tag formats are supported. Scanning does not change your characters. If an option is found but unavailable, check its edition, prerequisites, or spell-list eligibility.
 
 ### Can I add homebrew or enter something manually?
 
@@ -80,7 +80,7 @@ It can track things like your HP, spell slots, uses, concentration, and supporte
 
 ### Does changing a source note update my character automatically?
 
-No. Your character keeps its saved setup. Use **Refresh rules** on the relevant linked record when you intentionally want to apply a source change, then review the result. Back up first if you’ve made manual corrections. A library scan doesn’t refresh your character.
+No. Your character keeps its saved setup. If Build offers **Correct source editions**, check the identified original notes and confirm the correction only when their book and edition are correct. Then use **Refresh rules** on the relevant linked record when you intentionally want to apply a source change, and review the result. Back up first if you’ve made manual corrections. A library scan doesn’t refresh your character.
 
 ## Saves, sharing, and support
 

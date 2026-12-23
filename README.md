@@ -4,7 +4,7 @@ Build, level and play D&D 5e characters in Obsidian. Roll from the sheet, manage
 
 ## Desktop beta
 
-The beta and its public updates are free. Version 0.40.790 requires Obsidian 1.15.1 or newer and has been tested on Windows desktop Obsidian 1.15.1 with a local, non-synced vault. Start in a separate test vault and keep a backup. This desktop-only build is not available on mobile; macOS, Linux and vault sync remain untested.
+The beta and its public updates are free. Version 0.40.828 requires Obsidian 1.15.1 or newer and has been tested on Windows desktop Obsidian 1.15.1 with a local, non-synced vault. Start in a separate test vault and keep a backup. This desktop-only build is not available on mobile; macOS, Linux and vault sync remain untested. The JavaScript file is slightly above the Obsidian Sync Standard 5 MB per-file limit.
 
 **Updating from 0.40.763 or earlier?** The official-directory identity is now `automated-dnd-character-sheet` (display name **Automated DnD Character Sheet**). Back up your vault, disable the old installation, keep its settings until verified, and follow the [one-time upgrade guide](START%20HERE.md#one-time-upgrade-from-040763-or-earlier). Character notes, data and templates stay in their existing locations. The new installation copies validated previous settings only if it has no settings of its own and refuses to start if the old plugin is enabled.
 
