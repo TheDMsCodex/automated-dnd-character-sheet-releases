@@ -48,6 +48,14 @@ Check that the relevant notes folder is in the **Notes library**, or that **Show
 
 Use **Scan options** to check what the plugin sees. A large library can take a while; the scan button shows when it’s working. The scan separates library problems from rules needing automation review. A review notice does not necessarily mean a note failed to import. Both `ttrpg-cli/` and `ttrpg/` CLI tag formats are supported. Scanning does not change your characters. If an option is found but unavailable, check its edition, prerequisites, or spell-list eligibility.
 
+### What are Notes library automation reviews? Can I still use those options?
+
+**Yes.** The sheet found those notes. An automation review means part of a rule may need your input, not that the note failed to import. For example, the sheet might apply an item’s AC bonus for you, but leave you to decide when a situational benefit applies.
+
+You don’t need to work through the whole list. Just check the options you add to your character. Compare the description with what’s on the sheet, then use the **Properties** cog to adjust supported rules to suit your game. You may still need to track some effects yourself.
+
+**Library problems to check** is a separate list. Use **Open note** to inspect any issue there. Scanning doesn’t change your characters.
+
 ### Can I add homebrew or enter something manually?
 
 Yes. Use **Install blank templates** in the plugin settings, fill in a copy, and add the folder containing your finished notes to the Notes library. You can also add options manually where the sheet offers **Add manually**, and configure supported mechanics through **Properties**. A plain rules description is useful for reference, but it does not automatically make every rule playable.
