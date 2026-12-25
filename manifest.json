@@ -1,7 +1,7 @@
 {
   "id": "automated-dnd-character-sheet",
   "name": "Automated DnD Character Sheet",
-  "version": "0.40.829",
+  "version": "0.40.830",
   "minAppVersion": "1.15.1",
   "description": "Create, level and play DnD 5e characters with built-in 2014 and 2024 SRD options, dice rolls, spells, equipment and editable mechanics.",
   "author": "Luke Griffiths",
